@@ -13,7 +13,7 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       initialBinding: AuthBinding(),
       title: 'assignment app',
-      themeMode: ThemeMode.light,
+      themeMode: ThemeMode.dark,
       theme: D4MAppTheme.lightTheme,
       darkTheme: D4MAppTheme.darkTheme,
       initialRoute:  AppPages.initial,

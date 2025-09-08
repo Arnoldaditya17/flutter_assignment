@@ -69,6 +69,7 @@ flutter:
     - assets/images/
     - assets/logos/
     - assets/lotties/
+    - assets/screenshots/
 
 
   # An image asset can refer to one or more resolution-specific "variants", see
